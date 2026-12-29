@@ -1,3 +1,3 @@
-# IT222_Jame branch2
+# IT222_Jame branch1
 Repository เเรกในการเรียนวิชาการพัฒนาเเละปฏิบัติการ นะครับ
 ทดลองเเก้ไขไฟล์ที่ branch1
